@@ -46,3 +46,6 @@ Solve LeetCode using Go, a daily problem from yihong [tg](https://t.me/hyi0618)
 | 2026-10-16 | [1544. 整理字符串](https://leetcode.cn/problems/make-the-string-great/description/)                                                                 | 🟢 Easy    |
 | 2026-10-17 | [3042. 统计前后缀下标对 I](https://leetcode.cn/problems/count-prefix-and-suffix-pairs-i/description/)                                               | 🟢 Easy    |
 | 2026-10-18 | [LCR 147. 最小栈](https://leetcode.cn/problems/bao-han-minhan-shu-de-zhan-lcof/description/)                                                        | 🟢 Easy    |
+| 2026-10-20 | [LCR 125. 图书整理 II](https://leetcode.cn/problems/yong-liang-ge-zhan-shi-xian-dui-lie-lcof/description/)                                          | 🟢 Easy    |
+| 2026-10-21 | [1018. 可被 5 整除的二进制前缀](https://leetcode.cn/problems/binary-prefix-divisible-by-5/description/)                                             | 🟢 Easy    |
+| 2026-10-22 | [13. 罗马数字转整数](https://leetcode.cn/problems/roman-to-integer/description/)                                                                    | 🟢 Easy    |
